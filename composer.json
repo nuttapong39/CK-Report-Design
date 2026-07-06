@@ -1,0 +1,14 @@
+{
+  "name": "ckh/ck-report-design",
+  "description": "CK Report Design — HOSxP Dashboard",
+  "type": "project",
+  "require": {
+    "php": ">=8.0",
+    "phpoffice/phpspreadsheet": "^3.0",
+    "mpdf/mpdf": "^8.2"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true
+  }
+}

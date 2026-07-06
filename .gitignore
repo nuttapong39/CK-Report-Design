@@ -1,0 +1,14 @@
+# Composer dependencies (copy vendor/ from source machine or run: composer install)
+vendor/
+
+# Sensitive config — copy from *.example.php and fill in your values
+config/db.php
+config/app.php
+
+# Uploaded assets (logo)
+assets/img/logo.*
+
+# Cache & temp
+*.log
+*.cache
+/tmp/
